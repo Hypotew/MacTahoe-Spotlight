@@ -98,3 +98,14 @@
 .spotlight-result:selected .spotlight-result-hint {
   color: rgba(255, 255, 255, 0.75);
 }
+
+.spotlight-section {
+  padding: 8px 10px 2px;
+  font-size: 12px;
+  font-weight: bold;
+  color: rgba(245, 245, 247, 0.5);
+}
+
+.theme-light .spotlight-section {
+  color: rgba(29, 29, 31, 0.5);
+}
