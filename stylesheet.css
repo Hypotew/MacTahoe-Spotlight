@@ -1,0 +1,87 @@
+/* MacTahoe Spotlight */
+/* Dark: rgba(28,28,30,0.85) / #f5f5f7. Light: rgba(255,255,255,0.88) / #1d1d1f. */
+
+.spotlight-container {
+  width: 640px;
+  padding: 8px;
+  border-radius: 26px;
+  background-color: rgba(28, 28, 30, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  color: #f5f5f7;
+}
+
+.spotlight-container.theme-light {
+  background-color: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  color: #1d1d1f;
+}
+
+.spotlight-entry,
+.spotlight-entry:focus,
+.spotlight-entry:hover {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 18px;
+  box-shadow: none;
+  background-color: transparent;
+  color: #f5f5f7;
+  font-size: 20px;
+  caret-color: #f5f5f7;
+  selection-background-color: #0a84ff;
+  selected-color: #ffffff;
+}
+
+.spotlight-entry StLabel.hint-text {
+  color: rgba(245, 245, 247, 0.45);
+}
+
+.spotlight-entry-icon {
+  icon-size: 20px;
+  padding-right: 10px;
+  color: rgba(245, 245, 247, 0.6);
+}
+
+.theme-light .spotlight-entry,
+.theme-light .spotlight-entry:focus,
+.theme-light .spotlight-entry:hover {
+  color: #1d1d1f;
+  caret-color: #1d1d1f;
+}
+
+.theme-light .spotlight-entry StLabel.hint-text,
+.theme-light .spotlight-entry-icon {
+  color: rgba(29, 29, 31, 0.45);
+}
+
+.spotlight-results {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  spacing: 2px;
+}
+
+.theme-light .spotlight-results {
+  border-top-color: rgba(0, 0, 0, 0.08);
+}
+
+.spotlight-result {
+  padding: 6px 10px;
+  border-radius: 14px;
+  background-color: transparent;
+  color: inherit;
+}
+
+.spotlight-result:selected {
+  background-color: rgba(10, 132, 255, 0.85);
+  color: #ffffff;
+}
+
+.spotlight-result-content {
+  spacing: 12px;
+}
+
+.spotlight-result-name {
+  font-size: 15px;
+}

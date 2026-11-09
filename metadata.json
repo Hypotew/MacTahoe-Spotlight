@@ -1,0 +1,12 @@
+{
+  "uuid": "mactahoe-spotlight@hypotew",
+  "name": "MacTahoe Spotlight",
+  "description": "Lanceur d'applications compact façon Spotlight pour GNOME Shell. Raccourci configurable (Super+Espace), Échap pour fermer.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/Hypotew/MacTahoe-Spotlight",
+  "settings-schema": "org.gnome.shell.extensions.mactahoe-spotlight",
+  "version-name": "2026.11-1",
+  "version": 1
+}
