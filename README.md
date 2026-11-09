@@ -1,7 +1,7 @@
 # MacTahoe Spotlight
 
 Lanceur d'applications compact façon Spotlight pour GNOME Shell 51 : une petite barre
-au centre de l'écran, on tape, Entrée lance l'application.
+au centre de l'écran, on tape, Entrée lance l'application. Fait aussi calculatrice.
 
 Inspiré de [itsnin/spotlight](https://github.com/itsnin/spotlight) (GPL-3.0), dont il reprend
 la fenêtre de préférences et les réglages. Le cœur a été réécrit : l'original déplaçait la
@@ -12,6 +12,7 @@ gnome-shell 51. Cette version a sa propre recherche et ne touche pas à la vue d
 
 - `lib/appSearch.js` : recherche d'applications avec le même moteur que GNOME
   (`Shell.AppSystem.search`), classée par fréquence d'utilisation.
+- `lib/calculator.js` : calculatrice (petit analyseur dédié, jamais `eval`).
 - `lib/launcher.js` : la fenêtre (calque transparent plein écran + barre centrée).
 - `extension.js` : branchement du raccourci clavier, et redirection de `Main.overview.toggle()`
   (touche Super, bouton Activités, coin actif) vers le lanceur. La vue d'ensemble reste
@@ -37,10 +38,10 @@ Après une modification du code : se déconnecter / reconnecter.
 | Naviguer | `↑` `↓` ou `Tab` |
 | Lancer | `Entrée` ou clic |
 | Fermer | `Échap` ou clic à côté |
+| Calculer | taper `12*8`, `(3,5+2)^2`… puis `Entrée` copie le résultat |
 
 Réglages (raccourci, thème clair/sombre) : `gnome-extensions prefs mactahoe-spotlight@hypotew`.
 
 ## Idées
 
 - Recherche de fichiers
-- Calculatrice
