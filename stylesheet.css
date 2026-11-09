@@ -85,3 +85,16 @@
 .spotlight-result-name {
   font-size: 15px;
 }
+
+.spotlight-result-hint {
+  font-size: 12px;
+  color: rgba(245, 245, 247, 0.5);
+}
+
+.theme-light .spotlight-result-hint {
+  color: rgba(29, 29, 31, 0.5);
+}
+
+.spotlight-result:selected .spotlight-result-hint {
+  color: rgba(255, 255, 255, 0.75);
+}
