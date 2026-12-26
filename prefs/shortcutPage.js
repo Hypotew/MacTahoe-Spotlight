@@ -1,4 +1,5 @@
 // MacTahoe Spotlight: shortcut preferences page
+// Based on itsnin/spotlight (https://github.com/itsnin/spotlight), GPL-3.0-or-later
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import Gtk from 'gi://Gtk';
@@ -7,13 +8,13 @@ import Gdk from 'gi://Gdk';
 
 export function buildShortcutPage(settings) {
     const group = new Adw.PreferencesGroup({
-        title: 'Keyboard Shortcut',
-        description: 'Set the shortcut to open Spotlight',
+        title: 'Raccourci clavier',
+        description: 'Définir le raccourci qui ouvre Spotlight',
     });
 
     const shortcutRow = new Adw.ActionRow({
-        title: 'Toggle shortcut',
-        subtitle: 'Click here, then press a key combination',
+        title: 'Ouvrir / fermer',
+        subtitle: 'Cliquer ici, puis appuyer sur une combinaison de touches',
     });
 
     const shortcutLabel = new Gtk.Label({
@@ -29,7 +30,7 @@ export function buildShortcutPage(settings) {
 
     shortcutRow.connect('activated', () => {
         capturing = true;
-        shortcutLabel.label = 'Press a key combination...';
+        shortcutLabel.label = 'Appuyer sur une combinaison…';
         shortcutRow.grab_focus();
     });
 
@@ -66,11 +67,11 @@ export function buildShortcutPage(settings) {
     group.add(shortcutRow);
 
     const resetRow = new Adw.ActionRow({
-        title: 'Reset to default',
-        subtitle: 'Set shortcut to Ctrl+Space',
+        title: 'Rétablir la valeur par défaut',
+        subtitle: 'Remettre le raccourci Super+Espace',
     });
     const resetButton = new Gtk.Button({
-        label: 'Reset',
+        label: 'Rétablir',
         valign: Gtk.Align.CENTER,
     });
     resetButton.connect('clicked', () => {
@@ -85,7 +86,7 @@ export function buildShortcutPage(settings) {
 
 function formatShortcut(shortcutArray) {
     if (!shortcutArray || shortcutArray.length === 0)
-        return 'Not set (will default to Ctrl+Space)';
+        return 'Non défini';
     const shortcut = shortcutArray[0];
     return shortcut
         .replace(/<Super>/g, 'Super+')

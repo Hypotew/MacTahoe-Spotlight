@@ -1,24 +1,25 @@
 // MacTahoe Spotlight: appearance preferences page
+// Based on itsnin/spotlight (https://github.com/itsnin/spotlight), GPL-3.0-or-later
 // SPDX-License-Identifier: GPL-3.0-or-later
 import Adw from 'gi://Adw';
 import Gtk from 'gi://Gtk';
 
 // Theme options. Default follows the system style, dark and light force a specific appearance.
 const THEMES = [
-    { value: 'default', label: 'Default', subtitle: 'Follow GNOME system style' },
-    { value: 'dark', label: 'Dark', subtitle: 'Always use dark appearance' },
-    { value: 'light', label: 'Light', subtitle: 'Always use light appearance' },
+    { value: 'default', label: 'Système', subtitle: 'Suivre le style de GNOME' },
+    { value: 'dark', label: 'Sombre', subtitle: 'Toujours en sombre' },
+    { value: 'light', label: 'Clair', subtitle: 'Toujours en clair' },
 ];
 
 export function buildAppearancePage(settings) {
     const group = new Adw.PreferencesGroup({
-        title: 'Appearance',
-        description: 'Choose the visual style',
+        title: 'Apparence',
+        description: 'Choisir le style visuel',
     });
 
     const themeRow = new Adw.ComboRow({
-        title: 'Theme',
-        subtitle: 'Dark, light, or follow system',
+        title: 'Thème',
+        subtitle: 'Sombre, clair ou comme le système',
     });
 
     const list = new Gtk.StringList();

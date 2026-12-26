@@ -1,4 +1,5 @@
 // MacTahoe Spotlight: preferences window
+// Based on itsnin/spotlight (https://github.com/itsnin/spotlight), GPL-3.0-or-later
 // SPDX-License-Identifier: GPL-3.0-or-later
 import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 import Adw from 'gi://Adw';
@@ -13,24 +14,24 @@ export default class SpotlightPreferences extends ExtensionPreferences {
         const settings = this.getSettings();
 
         const keyboardPage = new Adw.PreferencesPage({
-            title: 'Keyboard',
+            title: 'Clavier',
             icon_name: 'input-keyboard-symbolic',
         });
         keyboardPage.add(buildShortcutPage(settings));
         window.add(keyboardPage);
 
         const appearancePage = new Adw.PreferencesPage({
-            title: 'Appearance',
+            title: 'Apparence',
             icon_name: 'applications-graphics-symbolic',
         });
         appearancePage.add(buildAppearancePage(settings));
         window.add(appearancePage);
 
         const aboutPage = new Adw.PreferencesPage({
-            title: 'About',
+            title: 'À propos',
             icon_name: 'help-about-symbolic',
         });
-        aboutPage.add(buildAboutPage());
+        aboutPage.add(buildAboutPage(this.metadata));
         window.add(aboutPage);
 
         window.set_search_enabled(true);
