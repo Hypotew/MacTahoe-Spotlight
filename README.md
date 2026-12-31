@@ -1,46 +1,55 @@
 # MacTahoe Spotlight
 
-Lanceur d'applications compact façon Spotlight pour GNOME Shell 51 : une petite barre
-au centre de l'écran, on tape, Entrée lance l'application. Cherche aussi les fichiers et fait calculatrice.
+A compact Spotlight-style launcher for GNOME Shell 51: a small bar in the middle of the
+screen, type, press Enter to launch the app. It also searches files and works as a calculator.
 
-Inspiré de [itsnin/spotlight](https://github.com/itsnin/spotlight) (GPL-3.0), dont il reprend
-la fenêtre de préférences et les réglages. Le cœur a été réécrit : l'original déplaçait la
-recherche de la vue d'ensemble de GNOME dans sa propre fenêtre, ce qui faisait planter
-gnome-shell 51. Cette version a sa propre recherche et ne touche pas à la vue d'ensemble.
+Inspired by [itsnin/spotlight](https://github.com/itsnin/spotlight) (GPL-3.0), from which it takes
+the preferences window and the settings. The core has been rewritten: the original moved the
+GNOME overview's search into its own window, which crashed gnome-shell 51. This version has
+its own search and leaves the overview's search alone.
 
-## Fonctionnement
+The interface is currently in French only.
 
-- `lib/appSearch.js` : recherche d'applications avec le même moteur que GNOME
-  (`Shell.AppSystem.search`), classée par fréquence d'utilisation.
-- `lib/calculator.js` : calculatrice (petit analyseur dédié, jamais `eval`).
-- `lib/fileSearch.js` : recherche de fichiers via le fournisseur de recherche de Fichiers
-  (Nautilus, index localsearch), comme la vue d'ensemble de GNOME.
-- `lib/launcher.js` : la fenêtre (calque transparent plein écran + barre centrée).
-- `extension.js` : branchement du raccourci clavier, et redirection de `Main.overview.toggle()`
-  (touche Super, bouton Activités, coin actif) vers le lanceur. La vue d'ensemble reste
-  accessible par les gestes et le dock, et n'est plus affichée à la connexion.
+## How it works
+
+- `lib/appSearch.js`: application search using the same engine as GNOME
+  (`Shell.AppSystem.search`), ranked by how often you use each app.
+- `lib/calculator.js`: calculator (a small dedicated parser, never `eval`).
+- `lib/fileSearch.js`: file search through the search provider of Files
+  (Nautilus, localsearch index), like the GNOME overview.
+- `lib/launcher.js`: the window (a transparent full-screen layer and a centered bar).
+- `extension.js`: sets up the keyboard shortcut and redirects `Main.overview.toggle()`
+  (Super key, Activities button, hot corner) to the launcher. The overview is still
+  available through gestures and the dock, and no longer opens at login.
 
 ## Installation
 
 ```sh
-ln -sfn ~/PP/MacTahoe-Spotlight ~/.local/share/gnome-shell/extensions/mactahoe-spotlight@hypotew
-glib-compile-schemas ~/PP/MacTahoe-Spotlight/schemas/
-# se déconnecter / reconnecter, puis :
+git clone https://github.com/Hypotew/MacTahoe-Spotlight.git
+cd MacTahoe-Spotlight
+glib-compile-schemas schemas/
+mkdir -p ~/.local/share/gnome-shell/extensions
+ln -sfn "$PWD" ~/.local/share/gnome-shell/extensions/mactahoe-spotlight@hypotew
+# log out and back in, then:
 gnome-extensions enable mactahoe-spotlight@hypotew
 ```
 
-Après une modification du code : se déconnecter / reconnecter.
+After changing the code, log out and back in.
 
-## Utilisation
+## Usage
 
-| Action | Touche |
+| Action | Key |
 |---|---|
-| Ouvrir / fermer | `Super`, `Super+Espace` (réglable) ou bouton en haut à gauche |
-| Vue d'ensemble GNOME | balayage 3 doigts vers le haut, ou bouton grille du dock |
-| Naviguer | `↑` `↓` ou `Tab` |
-| Lancer | `Entrée` ou clic |
-| Fermer | `Échap` ou clic à côté |
-| Fichiers | à partir de 3 caractères, section « Fichiers » sous les applis ; `Entrée` ouvre le fichier |
-| Calculer | taper `12*8`, `(3,5+2)^2`… puis `Entrée` copie le résultat |
+| Open / close | `Super`, `Super+Space` (configurable) or the top-left button |
+| GNOME overview | three-finger swipe up, or the dock's app grid button |
+| Navigate | `↑` `↓` or `Tab` |
+| Launch | `Enter` or click |
+| Close | `Esc` or click outside |
+| Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
+| Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
 
-Réglages (raccourci, thème clair/sombre) : `gnome-extensions prefs mactahoe-spotlight@hypotew`.
+Settings (shortcut, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
+
+## License
+
+GPL-3.0-or-later, see [LICENSE](LICENSE).
