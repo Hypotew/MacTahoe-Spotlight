@@ -59,6 +59,19 @@
   color: rgba(29, 29, 31, 0.6);
 }
 
+.spotlight-completion {
+  padding: 1px 4px 1px 0;
+  border-radius: 6px;
+  background-color: rgba(10, 132, 255, 0.38);
+  color: rgba(245, 245, 247, 0.85);
+  font-size: 20px;
+}
+
+.theme-light .spotlight-completion {
+  background-color: rgba(10, 132, 255, 0.25);
+  color: rgba(29, 29, 31, 0.8);
+}
+
 .spotlight-results {
   /* The sides keep a row that is cut off mid-unroll clear of the round corners. */
   padding: 6px 2px 0;

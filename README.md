@@ -46,6 +46,7 @@ After changing the code, log out and back in.
 | GNOME overview | three-finger swipe up, or the dock's app grid button |
 | Navigate | `↑` `↓` or `Tab` |
 | Launch | `Enter` or click |
+| Complete | `→` types in the highlighted end of the name |
 | Close | `Esc` or click outside |
 | Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
