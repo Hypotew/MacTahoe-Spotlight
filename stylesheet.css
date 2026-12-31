@@ -116,6 +116,14 @@
   color: rgba(255, 255, 255, 0.75);
 }
 
+.spotlight-action-icon {
+  icon-size: 18px;
+  padding: 7px;
+  border-radius: 9px;
+  background-color: rgba(120, 126, 145, 0.85);
+  color: #ffffff;
+}
+
 .spotlight-section {
   padding: 8px 10px 2px;
   font-size: 12px;

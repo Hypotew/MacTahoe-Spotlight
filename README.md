@@ -17,6 +17,8 @@ The interface is currently in French only.
 - `lib/calculator.js`: calculator (a small dedicated parser, never `eval`).
 - `lib/fileSearch.js`: file search through the search provider of Files
   (Nautilus, localsearch index), like the GNOME overview.
+- `lib/actions.js`: system actions (lock, suspend, log out, restart, power off, dark style, do not
+  disturb, screenshot, empty trash) and the actions applications declare, as in the dock's menu.
 - `lib/launcher.js`: the window (a transparent full-screen layer and a centered bar).
 - `lib/glass.js`: the Liquid Glass background (live blur, bent edges, bright rim), with its own
   shader. It does not need Blur my Shell.
@@ -49,6 +51,7 @@ After changing the code, log out and back in.
 | Complete | `→` types in the highlighted end of the name |
 | Close | `Esc` or click outside |
 | Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
+| Actions | from 3 characters, in the "Actions" section: `verrouiller`, `éteindre`, `fenêtre privée`… |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
 
 Settings (shortcut, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
