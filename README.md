@@ -1,7 +1,8 @@
 # MacTahoe Spotlight
 
 A compact Spotlight-style launcher for GNOME Shell 51: a small bar in the middle of the
-screen, type, press Enter to launch the app. It also searches files and works as a calculator.
+screen, type, press Enter to launch the app. It also searches files and works as a calculator and unit
+converter.
 
 Inspired by [itsnin/spotlight](https://github.com/itsnin/spotlight) (GPL-3.0), from which it takes
 the preferences window and the settings. The core has been rewritten: the original moved the
@@ -15,6 +16,7 @@ The interface is currently in French only.
 - `lib/appSearch.js`: application search using the same engine as GNOME
   (`Shell.AppSystem.search`), ranked by how often you use each app.
 - `lib/calculator.js`: calculator (a small dedicated parser, never `eval`).
+- `lib/units.js`: unit conversions, computed locally (no currencies).
 - `lib/fileSearch.js`: file search through the search provider of Files
   (Nautilus, localsearch index), like the GNOME overview.
 - `lib/actions.js`: system actions (lock, suspend, log out, restart, power off, dark style, do not
@@ -55,6 +57,7 @@ back in.
 | Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
 | Actions | from 3 characters, in the "Actions" section: `verrouiller`, `éteindre`, `fenêtre privée`… |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
+| Convert | type `10 km en miles`, `20 °C en °F`, `3 h en min`, or just `10 km`; `Enter` copies the number |
 | Quick keys | exact letters put an action first: `vr` lock, `mv` suspend, `sd` log out, `rd` restart, `et` power off, `st` style, `np` do not disturb, `ce` screenshot, `vc` empty trash, `fp` private window |
 
 Settings (shortcut, quick keys, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
