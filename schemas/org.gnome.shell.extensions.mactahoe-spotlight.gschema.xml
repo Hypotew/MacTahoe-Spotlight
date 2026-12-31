@@ -12,5 +12,11 @@
       <summary>Theme preference</summary>
       <description>Color theme for MacTahoe Spotlight. Values: default (follows system), dark, light.</description>
     </key>
+    <!-- Only the changes: action id to key, an empty key removes it. Defaults are in lib/quickKeys.js. -->
+    <key name="quick-keys" type="a{ss}">
+      <default>{}</default>
+      <summary>Quick keys</summary>
+      <description>Letters that call an action directly, where they differ from the defaults.</description>
+    </key>
   </schema>
 </schemalist>

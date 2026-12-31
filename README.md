@@ -19,6 +19,7 @@ The interface is currently in French only.
   (Nautilus, localsearch index), like the GNOME overview.
 - `lib/actions.js`: system actions (lock, suspend, log out, restart, power off, dark style, do not
   disturb, screenshot, empty trash) and the actions applications declare, as in the dock's menu.
+- `lib/quickKeys.js`: default quick keys and the ones changed in the settings.
 - `lib/launcher.js`: the window (a transparent full-screen layer and a centered bar).
 - `lib/glass.js`: the Liquid Glass background (live blur, bent edges, bright rim), with its own
   shader. It does not need Blur my Shell.
@@ -38,7 +39,8 @@ ln -sfn "$PWD" ~/.local/share/gnome-shell/extensions/mactahoe-spotlight@hypotew
 gnome-extensions enable mactahoe-spotlight@hypotew
 ```
 
-After changing the code, log out and back in.
+After changing or updating the code, run `glib-compile-schemas schemas/` again, then log out and
+back in.
 
 ## Usage
 
@@ -53,8 +55,9 @@ After changing the code, log out and back in.
 | Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
 | Actions | from 3 characters, in the "Actions" section: `verrouiller`, `éteindre`, `fenêtre privée`… |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
+| Quick keys | exact letters put an action first: `vr` lock, `mv` suspend, `sd` log out, `rd` restart, `et` power off, `st` style, `np` do not disturb, `ce` screenshot, `vc` empty trash, `fp` private window |
 
-Settings (shortcut, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
+Settings (shortcut, quick keys, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
 
 ## License
 

@@ -4,6 +4,7 @@
 import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 import Adw from 'gi://Adw';
 import {buildShortcutPage} from './prefs/shortcutPage.js';
+import {buildQuickKeysPage} from './prefs/quickKeysPage.js';
 import {buildAppearancePage} from './prefs/appearancePage.js';
 import {buildAboutPage} from './prefs/aboutPage.js';
 
@@ -18,6 +19,7 @@ export default class SpotlightPreferences extends ExtensionPreferences {
             icon_name: 'input-keyboard-symbolic',
         });
         keyboardPage.add(buildShortcutPage(settings));
+        keyboardPage.add(buildQuickKeysPage(settings));
         window.add(keyboardPage);
 
         const appearancePage = new Adw.PreferencesPage({
