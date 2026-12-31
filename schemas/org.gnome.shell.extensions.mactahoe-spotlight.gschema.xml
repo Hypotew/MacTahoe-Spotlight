@@ -18,5 +18,15 @@
       <summary>Quick keys</summary>
       <description>Letters that call an action directly, where they differ from the defaults.</description>
     </key>
+    <key name="size" type="s">
+      <default>'auto'</default>
+      <summary>Size</summary>
+      <description>Size of the launcher. Values: auto (follows the screen), small, medium, large, huge.</description>
+    </key>
+    <key name="clipboard-history" type="b">
+      <default>true</default>
+      <summary>Clipboard history</summary>
+      <description>Keep the last copied texts, in memory only.</description>
+    </key>
   </schema>
 </schemalist>

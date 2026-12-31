@@ -5,6 +5,7 @@ import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/ex
 import Adw from 'gi://Adw';
 import {buildShortcutPage} from './prefs/shortcutPage.js';
 import {buildQuickKeysPage} from './prefs/quickKeysPage.js';
+import {buildClipboardPage} from './prefs/clipboardPage.js';
 import {buildAppearancePage} from './prefs/appearancePage.js';
 import {buildAboutPage} from './prefs/aboutPage.js';
 
@@ -21,6 +22,13 @@ export default class SpotlightPreferences extends ExtensionPreferences {
         keyboardPage.add(buildShortcutPage(settings));
         keyboardPage.add(buildQuickKeysPage(settings));
         window.add(keyboardPage);
+
+        const clipboardPage = new Adw.PreferencesPage({
+            title: 'Presse-papiers',
+            icon_name: 'edit-paste-symbolic',
+        });
+        clipboardPage.add(buildClipboardPage(settings));
+        window.add(clipboardPage);
 
         const appearancePage = new Adw.PreferencesPage({
             title: 'Apparence',

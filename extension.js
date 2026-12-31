@@ -9,7 +9,7 @@ import {Launcher} from './lib/launcher.js';
 export default class SpotlightExtension extends Extension {
     enable() {
         this._settings = this.getSettings();
-        this._launcher = new Launcher(this._settings);
+        this._launcher = new Launcher(this._settings, this.path);
         // POPUP mode is included so the same shortcut closes the launcher while it
         // holds the keyboard. Mutter follows changes to the key on its own.
         Main.wm.addKeybinding('toggle-shortcut', this._settings,

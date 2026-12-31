@@ -11,6 +11,14 @@ const THEMES = [
     { value: 'light', label: 'Clair', subtitle: 'Toujours en clair' },
 ];
 
+const SIZES = [
+    { value: 'auto', label: 'Automatique' },
+    { value: 'small', label: 'Petite' },
+    { value: 'medium', label: 'Moyenne' },
+    { value: 'large', label: 'Grande' },
+    { value: 'huge', label: 'Très grande' },
+];
+
 export function buildAppearancePage(settings) {
     const group = new Adw.PreferencesGroup({
         title: 'Apparence',
@@ -38,6 +46,17 @@ export function buildAppearancePage(settings) {
     });
 
     group.add(themeRow);
+
+    const sizeRow = new Adw.ComboRow({
+        title: 'Taille',
+        subtitle: 'Automatique suit la largeur de l’écran',
+        model: Gtk.StringList.new(SIZES.map(size => size.label)),
+    });
+    sizeRow.selected = Math.max(0,
+        SIZES.findIndex(size => size.value === settings.get_string('size')));
+    sizeRow.connect('notify::selected', () =>
+        settings.set_string('size', SIZES[sizeRow.selected].value));
+    group.add(sizeRow);
     return group;
 }
 

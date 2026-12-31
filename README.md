@@ -21,6 +21,10 @@ The interface is currently in French only.
   (Nautilus, localsearch index), like the GNOME overview.
 - `lib/actions.js`: system actions (lock, suspend, log out, restart, power off, dark style, do not
   disturb, screenshot, empty trash) and the actions applications declare, as in the dock's menu.
+- `lib/appCatalog.js`, `lib/recentFiles.js`, `lib/clipboardHistory.js`: what the Applications,
+  Files and Clipboard buttons list. Copied texts stay in memory only: locking the screen or
+  logging out erases them, and the settings can turn the history off.
+- `style.css`, `lib/scaledStyle.js`: the style, enlarged to suit the width of the screen.
 - `lib/quickKeys.js`: default quick keys and the ones changed in the settings.
 - `lib/launcher.js`: the window (a transparent full-screen layer and a centered bar).
 - `lib/glass.js`: the Liquid Glass background (live blur, bent edges, bright rim), with its own
@@ -58,9 +62,11 @@ back in.
 | Actions | from 3 characters, in the "Actions" section: `verrouiller`, `éteindre`, `fenêtre privée`… |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
 | Convert | type `10 km en miles`, `20 °C en °F`, `3 h en min`, or just `10 km`; `Enter` copies the number |
+| Buttons | `Ctrl+1` applications, `Ctrl+2` recent files, `Ctrl+3` actions, `Ctrl+4` clipboard history; or `→` then `Enter`; `Esc` goes back |
+| Clipboard | `Enter` copies the text again, `Delete` removes it from the history |
 | Quick keys | exact letters put an action first: `vr` lock, `mv` suspend, `sd` log out, `rd` restart, `et` power off, `st` style, `np` do not disturb, `ce` screenshot, `vc` empty trash, `fp` private window |
 
-Settings (shortcut, quick keys, light/dark theme): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
+Settings (shortcut, quick keys, clipboard history, light/dark theme, size): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
 
 ## License
 
