@@ -18,6 +18,8 @@ The interface is currently in French only.
 - `lib/fileSearch.js`: file search through the search provider of Files
   (Nautilus, localsearch index), like the GNOME overview.
 - `lib/launcher.js`: the window (a transparent full-screen layer and a centered bar).
+- `lib/glass.js`: the Liquid Glass background (live blur, bent edges, bright rim), with its own
+  shader. It does not need Blur my Shell.
 - `extension.js`: sets up the keyboard shortcut and redirects `Main.overview.toggle()`
   (Super key, Activities button, hot corner) to the launcher. The overview is still
   available through gestures and the dock, and no longer opens at login.

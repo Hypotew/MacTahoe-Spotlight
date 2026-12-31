@@ -1,23 +1,25 @@
 /* MacTahoe Spotlight */
-/* Dark: rgba(28,28,30,0.85) / #f5f5f7. Light: rgba(255,255,255,0.88) / #1d1d1f. */
+/* The glass itself (blur, tint, bright rim) is drawn by lib/glass.js. */
 
-.spotlight-container {
+.spotlight-panel {
   width: 640px;
-  padding: 8px;
   /* Half the height of the bare search field: a pill on its own, and the same
      corners once the results unroll, so they never jump. */
   border-radius: 31px;
-  background-color: rgba(28, 28, 30, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  /* Hidden by the glass, but the shadow needs a shape to be cast from. */
+  background-color: #2a2a2e;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
   color: #f5f5f7;
 }
 
-.spotlight-container.theme-light {
-  background-color: rgba(255, 255, 255, 0.88);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+.spotlight-panel.theme-light {
+  background-color: #f0f0f4;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22);
   color: #1d1d1f;
+}
+
+.spotlight-container {
+  padding: 9px;
 }
 
 .spotlight-entry,
@@ -36,7 +38,7 @@
 }
 
 .spotlight-entry StLabel.hint-text {
-  color: rgba(245, 245, 247, 0.45);
+  color: rgba(245, 245, 247, 0.6);
 }
 
 .spotlight-entry-icon {
@@ -54,7 +56,7 @@
 
 .theme-light .spotlight-entry StLabel.hint-text,
 .theme-light .spotlight-entry-icon {
-  color: rgba(29, 29, 31, 0.45);
+  color: rgba(29, 29, 31, 0.6);
 }
 
 .spotlight-results {
