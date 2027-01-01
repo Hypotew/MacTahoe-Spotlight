@@ -9,7 +9,13 @@ the preferences window and the settings. The core has been rewritten: the origin
 GNOME overview's search into its own window, which crashed gnome-shell 51. This version has
 its own search and leaves the overview's search alone.
 
-The interface is currently in French only.
+The interface is in English and French, and follows the language of the system.
+
+![The search field and its four buttons](docs/bar.png)
+
+![Every application, in the dark and light styles](docs/applications.png)
+
+![Search with completion, and the list of actions](docs/search.png)
 
 ## How it works
 
@@ -58,15 +64,25 @@ back in.
 | Launch | `Enter` or click |
 | Complete | `→` types in the highlighted end of the name |
 | Close | `Esc` or click outside |
-| Files | from 3 characters, in the "Fichiers" section below the apps; `Enter` opens the file |
-| Actions | from 3 characters, in the "Actions" section: `verrouiller`, `éteindre`, `fenêtre privée`… |
+| Files | from 3 characters, in the "Files" section below the apps; `Enter` opens the file |
+| Actions | from 3 characters, in the "Actions" section: `lock`, `power off`, `private window`… |
 | Calculate | type `12*8`, `(3,5+2)^2`… then `Enter` copies the result |
-| Convert | type `10 km en miles`, `20 °C en °F`, `3 h en min`, or just `10 km`; `Enter` copies the number |
+| Convert | type `10 km in miles`, `20 °C in °F`, `3 h in min`, or just `10 km`; `Enter` copies the number |
 | Buttons | `Ctrl+1` applications, `Ctrl+2` recent files, `Ctrl+3` actions, `Ctrl+4` clipboard history; or `→` then `Enter`; `Esc` goes back |
 | Clipboard | `Enter` copies the text again, `Delete` removes it from the history |
-| Quick keys | exact letters put an action first: `vr` lock, `mv` suspend, `sd` log out, `rd` restart, `et` power off, `st` style, `np` do not disturb, `ce` screenshot, `vc` empty trash, `fp` private window |
+| Quick keys | exact letters put an action first: `lk` lock, `sp` suspend, `lo` log out, `rs` restart, `po` power off, `st` style, `dn` do not disturb, `sc` screenshot, `et` empty trash, `pw` private window. In French: `vr`, `mv`, `sd`, `rd`, `et`, `st`, `np`, `ce`, `vc`, `fp` |
 
 Settings (shortcut, quick keys, clipboard history, light/dark theme, size): `gnome-extensions prefs mactahoe-spotlight@hypotew`.
+
+## Translating
+
+Texts are in English in the code, and translated in `po/`. To add a language, copy
+`po/mactahoe-spotlight.pot` to `po/<language>.po`, fill it in, then:
+
+```sh
+mkdir -p locale/<language>/LC_MESSAGES
+msgfmt --check -o locale/<language>/LC_MESSAGES/mactahoe-spotlight.mo po/<language>.po
+```
 
 ## License
 

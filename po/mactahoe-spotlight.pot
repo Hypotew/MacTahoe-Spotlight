@@ -1,0 +1,508 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the MacTahoe Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MacTahoe Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 01:01+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:20
+msgid "Keyboard"
+msgstr ""
+
+#: prefs.js:28 lib/launcher.js:64 prefs/clipboardPage.js:9
+msgid "Clipboard"
+msgstr ""
+
+#: prefs.js:35 prefs/appearancePage.js:25
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:42 prefs/aboutPage.js:8
+msgid "About"
+msgstr ""
+
+#: lib/actions.js:121 lib/quickKeys.js:12
+msgid "Lock Screen"
+msgstr ""
+
+#: lib/actions.js:122
+msgid "lock session"
+msgstr ""
+
+#: lib/actions.js:128 lib/quickKeys.js:13
+msgid "Suspend"
+msgstr ""
+
+#: lib/actions.js:129
+msgid "sleep standby"
+msgstr ""
+
+#: lib/actions.js:135 lib/quickKeys.js:14
+msgid "Log Out"
+msgstr ""
+
+#: lib/actions.js:137
+msgid "logout sign out session"
+msgstr ""
+
+#: lib/actions.js:146 lib/quickKeys.js:15
+msgid "Restart"
+msgstr ""
+
+#: lib/actions.js:148
+msgid "reboot"
+msgstr ""
+
+#: lib/actions.js:154 lib/quickKeys.js:16
+msgid "Power Off"
+msgstr ""
+
+#: lib/actions.js:156
+msgid "shutdown shut down turn off"
+msgstr ""
+
+#: lib/actions.js:162
+msgid "Switch to Light Style"
+msgstr ""
+
+#: lib/actions.js:162
+msgid "Switch to Dark Style"
+msgstr ""
+
+#: lib/actions.js:163
+msgid "dark light mode theme"
+msgstr ""
+
+#: lib/actions.js:172
+msgid "Turn On Do Not Disturb"
+msgstr ""
+
+#: lib/actions.js:172
+msgid "Turn Off Do Not Disturb"
+msgstr ""
+
+#: lib/actions.js:173
+msgid "notifications silence dnd"
+msgstr ""
+
+#: lib/actions.js:179 lib/quickKeys.js:19
+msgid "Take a Screenshot"
+msgstr ""
+
+#: lib/actions.js:180
+msgid "capture video screencast record"
+msgstr ""
+
+#: lib/actions.js:187 lib/quickKeys.js:20
+msgid "Empty Trash"
+msgstr ""
+
+#: lib/actions.js:189
+msgid "delete bin"
+msgstr ""
+
+#: lib/actions.js:195 lib/appCatalog.js:17 lib/appCatalog.js:23
+#: prefs/appearancePage.js:10
+msgid "System"
+msgstr ""
+
+#: lib/appCatalog.js:11 lib/appCatalog.js:22
+msgid "Games"
+msgstr ""
+
+#: lib/appCatalog.js:12 lib/appCatalog.js:22
+msgid "Development"
+msgstr ""
+
+#: lib/appCatalog.js:13 lib/appCatalog.js:22
+msgid "Creativity"
+msgstr ""
+
+#: lib/appCatalog.js:14 lib/appCatalog.js:22
+msgid "Productivity"
+msgstr ""
+
+#: lib/appCatalog.js:15 lib/appCatalog.js:22
+msgid "Internet"
+msgstr ""
+
+#: lib/appCatalog.js:16 lib/appCatalog.js:23
+msgid "Education and Science"
+msgstr ""
+
+#: lib/appCatalog.js:18 lib/appCatalog.js:23
+msgid "Utilities"
+msgstr ""
+
+#: lib/appCatalog.js:20
+msgid "Other"
+msgstr ""
+
+#: lib/appCatalog.js:43
+msgid "Suggestions"
+msgstr ""
+
+#: lib/clipboardHistory.js:74
+msgid "Just now"
+msgstr ""
+
+#: lib/clipboardHistory.js:75
+#, javascript-format
+msgid "%d min ago"
+msgstr ""
+
+#: lib/clipboardHistory.js:76
+#, javascript-format
+msgid "%d h ago"
+msgstr ""
+
+#: lib/launcher.js:61
+msgid "Applications"
+msgstr ""
+
+#: lib/launcher.js:62 lib/launcher.js:1057
+msgid "Files"
+msgstr ""
+
+#: lib/launcher.js:63 lib/launcher.js:680
+msgid "Actions"
+msgstr ""
+
+#: lib/launcher.js:66
+msgid "Search"
+msgstr ""
+
+#: lib/launcher.js:574
+msgid "Enter to copy"
+msgstr ""
+
+#: lib/launcher.js:742
+msgid "The history is turned off in the settings"
+msgstr ""
+
+#: lib/launcher.js:743
+msgid "No results"
+msgstr ""
+
+#: lib/launcher.js:814
+msgid "Clear History"
+msgstr ""
+
+#: lib/launcher.js:839
+msgid "Show Less"
+msgstr ""
+
+#: lib/launcher.js:839
+msgid "Show All"
+msgstr ""
+
+#: lib/quickKeys.js:12
+msgctxt "quick key"
+msgid "lk"
+msgstr ""
+
+#: lib/quickKeys.js:13
+msgctxt "quick key"
+msgid "sp"
+msgstr ""
+
+#: lib/quickKeys.js:14
+msgctxt "quick key"
+msgid "lo"
+msgstr ""
+
+#: lib/quickKeys.js:15
+msgctxt "quick key"
+msgid "rs"
+msgstr ""
+
+#: lib/quickKeys.js:16
+msgctxt "quick key"
+msgid "po"
+msgstr ""
+
+#: lib/quickKeys.js:17
+msgctxt "quick key"
+msgid "st"
+msgstr ""
+
+#: lib/quickKeys.js:17
+msgid "Switch Style (Dark or Light)"
+msgstr ""
+
+#: lib/quickKeys.js:18
+msgctxt "quick key"
+msgid "dn"
+msgstr ""
+
+#: lib/quickKeys.js:18
+msgid "Do Not Disturb"
+msgstr ""
+
+#: lib/quickKeys.js:19
+msgctxt "quick key"
+msgid "sc"
+msgstr ""
+
+#: lib/quickKeys.js:20
+msgctxt "quick key"
+msgid "et"
+msgstr ""
+
+#: lib/quickKeys.js:21
+msgctxt "quick key"
+msgid "pw"
+msgstr ""
+
+#: lib/quickKeys.js:21
+msgid "New Private Window"
+msgstr ""
+
+#: lib/units.js:112
+msgctxt "unit"
+msgid "ly"
+msgstr ""
+
+#: lib/units.js:112
+msgctxt "unit"
+msgid "tbsp"
+msgstr ""
+
+#: lib/units.js:112
+msgctxt "unit"
+msgid "tsp"
+msgstr ""
+
+#: lib/units.js:112
+msgctxt "unit"
+msgid "US cup"
+msgstr ""
+
+#: lib/units.js:113
+msgctxt "unit"
+msgid "US pint"
+msgstr ""
+
+#: lib/units.js:113
+msgctxt "unit"
+msgid "US gal"
+msgstr ""
+
+#: lib/units.js:113
+msgctxt "unit"
+msgid "knots"
+msgstr ""
+
+#: lib/units.js:113
+msgctxt "unit"
+msgid "days"
+msgstr ""
+
+#: lib/units.js:114
+msgctxt "unit"
+msgid "weeks"
+msgstr ""
+
+#: lib/units.js:114
+msgctxt "unit"
+msgid "months"
+msgstr ""
+
+#: lib/units.js:114
+msgctxt "unit"
+msgid "years"
+msgstr ""
+
+#: lib/units.js:114
+msgctxt "unit"
+msgid "B"
+msgstr ""
+
+#: lib/units.js:115
+msgctxt "unit"
+msgid "kB"
+msgstr ""
+
+#: lib/units.js:115
+msgctxt "unit"
+msgid "MB"
+msgstr ""
+
+#: lib/units.js:115
+msgctxt "unit"
+msgid "GB"
+msgstr ""
+
+#: lib/units.js:115
+msgctxt "unit"
+msgid "TB"
+msgstr ""
+
+#: lib/units.js:116
+msgctxt "unit"
+msgid "KiB"
+msgstr ""
+
+#: lib/units.js:116
+msgctxt "unit"
+msgid "MiB"
+msgstr ""
+
+#: lib/units.js:116
+msgctxt "unit"
+msgid "GiB"
+msgstr ""
+
+#: lib/units.js:116
+msgctxt "unit"
+msgid "TiB"
+msgstr ""
+
+#: prefs/aboutPage.js:11
+msgid "A compact application launcher for GNOME Shell."
+msgstr ""
+
+#: prefs/aboutPage.js:14
+msgid "Version"
+msgstr ""
+
+#: prefs/aboutPage.js:18
+msgid "License"
+msgstr ""
+
+#: prefs/aboutPage.js:22
+msgid "Credits"
+msgstr ""
+
+#: prefs/aboutPage.js:23
+msgid "Preferences and settings based on itsnin/spotlight (GPL-3.0)."
+msgstr ""
+
+#: prefs/appearancePage.js:11
+msgid "Dark"
+msgstr ""
+
+#: prefs/appearancePage.js:12
+msgid "Light"
+msgstr ""
+
+#: prefs/appearancePage.js:16
+msgid "Automatic"
+msgstr ""
+
+#: prefs/appearancePage.js:17
+msgid "Small"
+msgstr ""
+
+#: prefs/appearancePage.js:18
+msgid "Medium"
+msgstr ""
+
+#: prefs/appearancePage.js:19
+msgid "Large"
+msgstr ""
+
+#: prefs/appearancePage.js:20
+msgid "Very Large"
+msgstr ""
+
+#: prefs/appearancePage.js:26
+msgid "Choose how the launcher looks"
+msgstr ""
+
+#: prefs/appearancePage.js:30
+msgid "Theme"
+msgstr ""
+
+#: prefs/appearancePage.js:31
+msgid "Dark, light or like the system"
+msgstr ""
+
+#: prefs/appearancePage.js:52
+msgid "Size"
+msgstr ""
+
+#: prefs/appearancePage.js:53
+msgid "Automatic follows the width of the screen"
+msgstr ""
+
+#: prefs/clipboardPage.js:10
+msgid "Copied texts stay in memory, never on the disk. They are erased when the screen locks or when you log out."
+msgstr ""
+
+#: prefs/clipboardPage.js:14
+msgid "Keep a History"
+msgstr ""
+
+#: prefs/clipboardPage.js:15
+msgid "The last 50 copied texts. Turning it off erases everything."
+msgstr ""
+
+#: prefs/quickKeysPage.js:11
+msgid "Quick Keys"
+msgstr ""
+
+#: prefs/quickKeysPage.js:12
+msgid "Typing these letters in the search field puts the action first. Leave empty for none."
+msgstr ""
+
+#: prefs/quickKeysPage.js:22
+msgid "Letters and digits only"
+msgstr ""
+
+#: prefs/quickKeysPage.js:25
+#, javascript-format
+msgid "Already used: %s"
+msgstr ""
+
+#: prefs/quickKeysPage.js:69
+msgid "Restore the Default Quick Keys"
+msgstr ""
+
+#: prefs/quickKeysPage.js:70 prefs/shortcutPage.js:75
+msgid "Restore"
+msgstr ""
+
+#: prefs/shortcutPage.js:12
+msgid "Keyboard Shortcut"
+msgstr ""
+
+#: prefs/shortcutPage.js:13
+msgid "The shortcut that opens the launcher"
+msgstr ""
+
+#: prefs/shortcutPage.js:17
+msgid "Open / Close"
+msgstr ""
+
+#: prefs/shortcutPage.js:18
+msgid "Click here, then press a key combination"
+msgstr ""
+
+#: prefs/shortcutPage.js:34
+msgid "Press a combination…"
+msgstr ""
+
+#: prefs/shortcutPage.js:71
+msgid "Restore the Default"
+msgstr ""
+
+#: prefs/shortcutPage.js:72
+msgid "Go back to Super+Space"
+msgstr ""
+
+#: prefs/shortcutPage.js:90
+msgid "Not set"
+msgstr ""

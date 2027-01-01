@@ -1,7 +1,8 @@
 {
   "uuid": "mactahoe-spotlight@hypotew",
   "name": "MacTahoe Spotlight",
-  "description": "Lanceur d'applications compact façon Spotlight pour GNOME Shell. Raccourci configurable (Super+Espace), Échap pour fermer.",
+  "description": "A compact macOS Spotlight-style launcher for GNOME Shell: apps, files, actions, clipboard history, quick math and unit conversions. Configurable shortcut (Super+Space), Esc to close.",
+  "gettext-domain": "mactahoe-spotlight",
   "shell-version": [
     "51"
   ],

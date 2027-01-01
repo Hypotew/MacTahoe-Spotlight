@@ -5,16 +5,17 @@
 import Gtk from 'gi://Gtk';
 import Adw from 'gi://Adw';
 import Gdk from 'gi://Gdk';
+import {_} from '../lib/i18n.js';
 
 export function buildShortcutPage(settings) {
     const group = new Adw.PreferencesGroup({
-        title: 'Raccourci clavier',
-        description: 'Définir le raccourci qui ouvre Spotlight',
+        title: _('Keyboard Shortcut'),
+        description: _('The shortcut that opens the launcher'),
     });
 
     const shortcutRow = new Adw.ActionRow({
-        title: 'Ouvrir / fermer',
-        subtitle: 'Cliquer ici, puis appuyer sur une combinaison de touches',
+        title: _('Open / Close'),
+        subtitle: _('Click here, then press a key combination'),
     });
 
     const shortcutLabel = new Gtk.Label({
@@ -30,7 +31,7 @@ export function buildShortcutPage(settings) {
 
     shortcutRow.connect('activated', () => {
         capturing = true;
-        shortcutLabel.label = 'Appuyer sur une combinaison…';
+        shortcutLabel.label = _('Press a combination…');
         shortcutRow.grab_focus();
     });
 
@@ -67,11 +68,11 @@ export function buildShortcutPage(settings) {
     group.add(shortcutRow);
 
     const resetRow = new Adw.ActionRow({
-        title: 'Rétablir la valeur par défaut',
-        subtitle: 'Remettre le raccourci Super+Espace',
+        title: _('Restore the Default'),
+        subtitle: _('Go back to Super+Space'),
     });
     const resetButton = new Gtk.Button({
-        label: 'Rétablir',
+        label: _('Restore'),
         valign: Gtk.Align.CENTER,
     });
     resetButton.connect('clicked', () => {
@@ -86,7 +87,7 @@ export function buildShortcutPage(settings) {
 
 function formatShortcut(shortcutArray) {
     if (!shortcutArray || shortcutArray.length === 0)
-        return 'Non défini';
+        return _('Not set');
     const shortcut = shortcutArray[0];
     return shortcut
         .replace(/<Super>/g, 'Super+')

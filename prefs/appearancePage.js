@@ -3,36 +3,37 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import Adw from 'gi://Adw';
 import Gtk from 'gi://Gtk';
+import {_, N_} from '../lib/i18n.js';
 
 // Theme options. Default follows the system style, dark and light force a specific appearance.
 const THEMES = [
-    { value: 'default', label: 'Système', subtitle: 'Suivre le style de GNOME' },
-    { value: 'dark', label: 'Sombre', subtitle: 'Toujours en sombre' },
-    { value: 'light', label: 'Clair', subtitle: 'Toujours en clair' },
+    { value: 'default', label: N_('System') },
+    { value: 'dark', label: N_('Dark') },
+    { value: 'light', label: N_('Light') },
 ];
 
 const SIZES = [
-    { value: 'auto', label: 'Automatique' },
-    { value: 'small', label: 'Petite' },
-    { value: 'medium', label: 'Moyenne' },
-    { value: 'large', label: 'Grande' },
-    { value: 'huge', label: 'Très grande' },
+    { value: 'auto', label: N_('Automatic') },
+    { value: 'small', label: N_('Small') },
+    { value: 'medium', label: N_('Medium') },
+    { value: 'large', label: N_('Large') },
+    { value: 'huge', label: N_('Very Large') },
 ];
 
 export function buildAppearancePage(settings) {
     const group = new Adw.PreferencesGroup({
-        title: 'Apparence',
-        description: 'Choisir le style visuel',
+        title: _('Appearance'),
+        description: _('Choose how the launcher looks'),
     });
 
     const themeRow = new Adw.ComboRow({
-        title: 'Thème',
-        subtitle: 'Sombre, clair ou comme le système',
+        title: _('Theme'),
+        subtitle: _('Dark, light or like the system'),
     });
 
     const list = new Gtk.StringList();
     for (const t of THEMES)
-        list.append(t.label);
+        list.append(_(t.label));
     themeRow.set_model(list);
 
     const current = settings.get_string('theme-preference');
@@ -48,9 +49,9 @@ export function buildAppearancePage(settings) {
     group.add(themeRow);
 
     const sizeRow = new Adw.ComboRow({
-        title: 'Taille',
-        subtitle: 'Automatique suit la largeur de l’écran',
-        model: Gtk.StringList.new(SIZES.map(size => size.label)),
+        title: _('Size'),
+        subtitle: _('Automatic follows the width of the screen'),
+        model: Gtk.StringList.new(SIZES.map(size => _(size.label))),
     });
     sizeRow.selected = Math.max(0,
         SIZES.findIndex(size => size.value === settings.get_string('size')));
